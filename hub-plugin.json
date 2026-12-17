@@ -5,7 +5,7 @@
   "iconSource": "icons8:forma-regular-filled/3dh1LSI09w2b",
   "description": "A mascot in the sidebar header, next to the search, with almost 5000 characters to choose from in Settings → Mascots. Pictures load from petdex.dev, the choice is kept in the browser.",
   "why": "The hub header comes alive",
-  "version": "1.3.6",
+  "version": "1.3.7",
   "hub": "^1.5",
   "web": "main.js",
   "i18n": {
